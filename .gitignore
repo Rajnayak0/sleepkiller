@@ -1,0 +1,26 @@
+﻿# Build output (auto-generated)
+app/build/
+build/
+.gradle/
+
+# Local machine config (never commit this)
+local.properties
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Log files
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# APK is intentionally tracked for direct download
+# !sleepkiller.apk
